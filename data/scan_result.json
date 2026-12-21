@@ -1,7 +1,7 @@
 {
   "recent_days": 1,
   "win_lookback_days": 1095,
-  "updated_at": "2026-12-21 19:13:12",
+  "updated_at": "2026-12-21 21:01:30",
   "total_watchlist": 379,
   "success_count": 379,
   "error_count": 0,
@@ -15,6 +15,7 @@
       "sector": "大盘指数",
       "tv_symbol": "KRX:KOSPI",
       "analyst": null,
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-21",
       "last_close": 5290.3398,
@@ -53,6 +54,7 @@
       "sector": "工业",
       "tv_symbol": "NASDAQ:AIRR",
       "analyst": null,
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 95.16,
@@ -91,6 +93,7 @@
       "sector": "工业",
       "tv_symbol": "AMEX:JETS",
       "analyst": null,
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 27.97,
@@ -129,6 +132,7 @@
       "sector": "能源",
       "tv_symbol": "AMEX:XLE",
       "analyst": null,
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 60.05,
@@ -168,15 +172,16 @@
       "sector": "公用事业",
       "tv_symbol": "AMEX:XLU",
       "analyst": null,
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 42.97,
       "chg_pct": 0.59,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 78.3,
-        "total": 23,
-        "wins": 18,
+        "win_pct": 79.2,
+        "total": 24,
+        "wins": 19,
         "early_stops": 5
       },
       "short_win": {
@@ -206,6 +211,7 @@
       "sector": "材料",
       "tv_symbol": "AMEX:XME",
       "analyst": null,
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 86.46,
@@ -253,6 +259,7 @@
         "target_low": 250.0,
         "upside_pct": 3.7
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 337.76,
@@ -301,15 +308,16 @@
         "target_low": 29.0,
         "upside_pct": 36.1
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 27.68,
       "chg_pct": 0.84,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 72.7,
-        "total": 22,
-        "wins": 16,
+        "win_pct": 71.4,
+        "total": 21,
+        "wins": 15,
         "early_stops": 6
       },
       "short_win": {
@@ -348,6 +356,7 @@
         "target_low": 18.0,
         "upside_pct": 310.4
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 12.27,
@@ -395,6 +404,7 @@
         "target_low": 150.0,
         "upside_pct": 39.8
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 153.22,
@@ -443,6 +453,7 @@
         "target_low": 7.0,
         "upside_pct": 439.4
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 3.43,
@@ -481,6 +492,7 @@
       "sector": "能源",
       "tv_symbol": "NYSE:BWLP",
       "analyst": null,
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 23.25,
@@ -529,6 +541,7 @@
         "target_low": 240.0,
         "upside_pct": 3.5
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 312.28,
@@ -578,6 +591,7 @@
         "target_low": 16.0,
         "upside_pct": 119.7
       },
+      "weekly": null,
       "bars": 730,
       "last_date": "2026-12-18",
       "last_close": 11.96,
@@ -625,6 +639,7 @@
         "target_low": 180.0,
         "upside_pct": 36.7
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 169.85,
@@ -672,6 +687,7 @@
         "target_low": 49.0,
         "upside_pct": 24.4
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 51.44,
@@ -721,6 +737,23 @@
         "target_low": 29.0,
         "upside_pct": 46.5
       },
+      "weekly": {
+        "long": {
+          "offset": 0,
+          "week_date": "2026-12-14",
+          "last_date": "2026-12-18",
+          "is_live": false,
+          "label": "上周",
+          "tags": [
+            "support"
+          ],
+          "count": 1,
+          "win_pct": 66.7,
+          "win_total": 18,
+          "win_wins": 12
+        },
+        "short": null
+      },
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 29.4,
@@ -768,15 +801,16 @@
         "target_low": 50.0,
         "upside_pct": 33.3
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 48.32,
       "chg_pct": 2.48,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 92.0,
-        "total": 25,
-        "wins": 23,
+        "win_pct": 91.7,
+        "total": 24,
+        "wins": 22,
         "early_stops": 2
       },
       "short_win": {
@@ -815,6 +849,7 @@
         "target_low": 324.0,
         "upside_pct": 16.9
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 417.49,
@@ -861,6 +896,24 @@
         "target_high": 520.0,
         "target_low": 415.0,
         "upside_pct": 20.3
+      },
+      "weekly": {
+        "long": {
+          "offset": 0,
+          "week_date": "2026-12-14",
+          "last_date": "2026-12-18",
+          "is_live": false,
+          "label": "上周",
+          "tags": [
+            "support",
+            "trend"
+          ],
+          "count": 2,
+          "win_pct": 66.7,
+          "win_total": 21,
+          "win_wins": 14
+        },
+        "short": null
       },
       "bars": 1000,
       "last_date": "2026-12-18",
@@ -909,6 +962,7 @@
         "target_low": 40.0,
         "upside_pct": 79.3
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 35.11,
@@ -956,6 +1010,7 @@
         "target_low": 45.0,
         "upside_pct": -29.9
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 240.76,
@@ -1003,6 +1058,7 @@
         "target_low": 17.0,
         "upside_pct": 175.7
       },
+      "weekly": null,
       "bars": 263,
       "last_date": "2026-12-18",
       "last_close": 8.16,
@@ -1050,16 +1106,33 @@
         "target_low": 5.0,
         "upside_pct": 21.8
       },
+      "weekly": {
+        "long": {
+          "offset": 0,
+          "week_date": "2026-12-14",
+          "last_date": "2026-12-18",
+          "is_live": false,
+          "label": "上周",
+          "tags": [
+            "breakout"
+          ],
+          "count": 1,
+          "win_pct": 66.7,
+          "win_total": 21,
+          "win_wins": 14
+        },
+        "short": null
+      },
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 5.42,
       "chg_pct": 4.43,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 80.6,
-        "total": 31,
+        "win_pct": 83.3,
+        "total": 30,
         "wins": 25,
-        "early_stops": 6
+        "early_stops": 5
       },
       "short_win": {
         "win_pct": 75.0,
@@ -1098,6 +1171,7 @@
         "target_low": 4.5,
         "upside_pct": 35.4
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 4.87,
@@ -1146,6 +1220,7 @@
         "target_low": 295.0,
         "upside_pct": 10.9
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 398.15,
@@ -1194,6 +1269,7 @@
         "target_low": 143.4791,
         "upside_pct": 18.9
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 142.08,
@@ -1241,6 +1317,7 @@
         "target_low": 125.0,
         "upside_pct": 14.8
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 125.51,
@@ -1288,6 +1365,7 @@
         "target_low": 1.6,
         "upside_pct": 136.1
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 3.1,
@@ -1335,6 +1413,7 @@
         "target_low": 300.0,
         "upside_pct": 46.2
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 294.88,
@@ -1382,15 +1461,16 @@
         "target_low": 205.45,
         "upside_pct": 25.1
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 214.01,
       "chg_pct": 4.49,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 72.4,
-        "total": 29,
-        "wins": 21,
+        "win_pct": 73.3,
+        "total": 30,
+        "wins": 22,
         "early_stops": 8
       },
       "short_win": {
@@ -1428,6 +1508,23 @@
         "target_high": 87.0,
         "target_low": 26.0,
         "upside_pct": 63.8
+      },
+      "weekly": {
+        "long": {
+          "offset": 0,
+          "week_date": "2026-12-14",
+          "last_date": "2026-12-18",
+          "is_live": false,
+          "label": "上周",
+          "tags": [
+            "support"
+          ],
+          "count": 1,
+          "win_pct": 66.7,
+          "win_total": 6,
+          "win_wins": 4
+        },
+        "short": null
       },
       "bars": 1000,
       "last_date": "2026-12-18",
@@ -1476,6 +1573,7 @@
         "target_low": 130.0,
         "upside_pct": 3.2
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 166.83,
@@ -1523,6 +1621,7 @@
         "target_low": 190.0,
         "upside_pct": 78.6
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 146.83,
@@ -1570,6 +1669,7 @@
         "target_low": 165.0,
         "upside_pct": 55.3
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 168.91,
@@ -1617,6 +1717,7 @@
         "target_low": 13.0,
         "upside_pct": 53.9
       },
+      "weekly": null,
       "bars": 479,
       "last_date": "2026-12-18",
       "last_close": 11.22,
@@ -1665,6 +1766,7 @@
         "target_low": 300.0,
         "upside_pct": 56.0
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 365.1,
@@ -1712,6 +1814,7 @@
         "target_low": 19.0,
         "upside_pct": 41.4
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 17.5,
@@ -1759,6 +1862,7 @@
         "target_low": 162.0,
         "upside_pct": 19.0
       },
+      "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-18",
       "last_close": 154.31,
