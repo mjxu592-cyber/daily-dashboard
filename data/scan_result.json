@@ -1,7 +1,7 @@
 {
   "recent_days": 1,
   "win_lookback_days": 1095,
-  "updated_at": "2026-12-22 18:36:51",
+  "updated_at": "2026-12-22 20:32:46",
   "total_watchlist": 379,
   "success_count": 379,
   "error_count": 0,
@@ -18,8 +18,8 @@
       "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-22",
-      "last_close": 27841.5,
-      "chg_pct": -1.19,
+      "last_close": 27827.75,
+      "chg_pct": -1.24,
       "bull_stack": false,
       "long_win": {
         "win_pct": 85.2,
@@ -42,7 +42,7 @@
           "early"
         ],
         "count": 1,
-        "signal_close": 27841.5,
+        "signal_close": 27827.75,
         "stop_price": 28342.25
       }
     },
@@ -414,8 +414,8 @@
         "actions_90d": {
           "up": 0,
           "down": 0,
-          "other": 13,
-          "total": 13
+          "other": 9,
+          "total": 9
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-02-09",
@@ -562,16 +562,16 @@
         "actions_90d": {
           "up": 0,
           "down": 0,
-          "other": 2,
-          "total": 2
+          "other": 1,
+          "total": 1
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-01-27",
         "days_to_earnings": 36,
         "earnings_is_estimate": false,
-        "target_mean": 1966.9584,
-        "target_high": 2814.3093,
-        "target_low": 828.3084,
+        "target_mean": 1966.3268,
+        "target_high": 2813.4058,
+        "target_low": 828.0424,
         "upside_pct": 39.6
       },
       "weekly": null,
@@ -628,8 +628,8 @@
         "actions_90d": {
           "up": 0,
           "down": 0,
-          "other": 20,
-          "total": 20
+          "other": 17,
+          "total": 17
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-01-26",
@@ -694,8 +694,8 @@
         "actions_90d": {
           "up": 0,
           "down": 0,
-          "other": 3,
-          "total": 3
+          "other": 2,
+          "total": 2
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-02-25",
@@ -773,12 +773,12 @@
           "strong_sell": 1,
           "total": 39
         },
-        "downgrade_90d_pct": 2.9,
+        "downgrade_90d_pct": 3.7,
         "actions_90d": {
           "up": 0,
           "down": 1,
-          "other": 33,
-          "total": 34
+          "other": 26,
+          "total": 27
         },
         "recent_downgrades": [
           {
@@ -850,8 +850,8 @@
         "actions_90d": {
           "up": 2,
           "down": 0,
-          "other": 34,
-          "total": 36
+          "other": 24,
+          "total": 26
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-02-25",
@@ -932,8 +932,8 @@
         "actions_90d": {
           "up": 0,
           "down": 0,
-          "other": 5,
-          "total": 5
+          "other": 2,
+          "total": 2
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-02-09",
@@ -1014,8 +1014,8 @@
         "actions_90d": {
           "up": 0,
           "down": 0,
-          "other": 8,
-          "total": 8
+          "other": 6,
+          "total": 6
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-02-15",
@@ -1158,12 +1158,12 @@
           "strong_sell": 0,
           "total": 48
         },
-        "downgrade_90d_pct": 11.4,
+        "downgrade_90d_pct": 12.9,
         "actions_90d": {
           "up": 3,
           "down": 4,
-          "other": 28,
-          "total": 35
+          "other": 24,
+          "total": 31
         },
         "recent_downgrades": [
           {
@@ -1265,21 +1265,14 @@
           "strong_sell": 0,
           "total": 12
         },
-        "downgrade_90d_pct": 8.3,
+        "downgrade_90d_pct": 0.0,
         "actions_90d": {
-          "up": 1,
-          "down": 1,
-          "other": 10,
-          "total": 12
+          "up": 0,
+          "down": 0,
+          "other": 1,
+          "total": 1
         },
-        "recent_downgrades": [
-          {
-            "date": "2026-12-08",
-            "firm": "Baird",
-            "from": "Outperform",
-            "to": "Neutral"
-          }
-        ],
+        "recent_downgrades": [],
         "next_earnings_date": "2027-02-23",
         "days_to_earnings": 63,
         "earnings_is_estimate": true,
@@ -1349,10 +1342,10 @@
         "next_earnings_date": "2027-03-01",
         "days_to_earnings": 69,
         "earnings_is_estimate": true,
-        "target_mean": 107.5436,
-        "target_high": 130.8722,
-        "target_low": 89.9978,
-        "upside_pct": 22.6
+        "target_mean": 107.5853,
+        "target_high": 130.9231,
+        "target_low": 90.0327,
+        "upside_pct": 22.7
       },
       "weekly": null,
       "bars": 734,
@@ -1469,8 +1462,8 @@
         "actions_90d": {
           "up": 1,
           "down": 0,
-          "other": 6,
-          "total": 7
+          "other": 5,
+          "total": 6
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-02-04",
@@ -1533,10 +1526,10 @@
         },
         "downgrade_90d_pct": 0.0,
         "actions_90d": {
-          "up": 1,
+          "up": 0,
           "down": 0,
-          "other": 15,
-          "total": 16
+          "other": 10,
+          "total": 10
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-03-16",
@@ -1601,8 +1594,8 @@
         "actions_90d": {
           "up": 0,
           "down": 0,
-          "other": 4,
-          "total": 4
+          "other": 1,
+          "total": 1
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-03-22",
@@ -1667,8 +1660,8 @@
         "actions_90d": {
           "up": 0,
           "down": 0,
-          "other": 5,
-          "total": 5
+          "other": 2,
+          "total": 2
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-03-31",
@@ -1729,12 +1722,12 @@
           "strong_sell": 0,
           "total": 23
         },
-        "downgrade_90d_pct": 5.3,
+        "downgrade_90d_pct": 6.7,
         "actions_90d": {
           "up": 1,
           "down": 1,
-          "other": 17,
-          "total": 19
+          "other": 13,
+          "total": 15
         },
         "recent_downgrades": [
           {
@@ -1806,8 +1799,8 @@
         "actions_90d": {
           "up": 0,
           "down": 0,
-          "other": 16,
-          "total": 16
+          "other": 14,
+          "total": 14
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-02-25",
@@ -1887,10 +1880,10 @@
         },
         "downgrade_90d_pct": 0.0,
         "actions_90d": {
-          "up": 1,
+          "up": 0,
           "down": 0,
           "other": 2,
-          "total": 3
+          "total": 2
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-02-01",
@@ -2088,10 +2081,10 @@
         },
         "downgrade_90d_pct": 0.0,
         "actions_90d": {
-          "up": 2,
+          "up": 1,
           "down": 0,
-          "other": 15,
-          "total": 17
+          "other": 12,
+          "total": 13
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-02-23",
@@ -2152,21 +2145,14 @@
           "strong_sell": 2,
           "total": 47
         },
-        "downgrade_90d_pct": 2.8,
+        "downgrade_90d_pct": 0.0,
         "actions_90d": {
-          "up": 5,
-          "down": 1,
-          "other": 30,
-          "total": 36
+          "up": 3,
+          "down": 0,
+          "other": 20,
+          "total": 23
         },
-        "recent_downgrades": [
-          {
-            "date": "2026-12-08",
-            "firm": "BNP Paribas",
-            "from": "Neutral",
-            "to": "Underperform"
-          }
-        ],
+        "recent_downgrades": [],
         "next_earnings_date": "2027-01-27",
         "days_to_earnings": 36,
         "earnings_is_estimate": true,
@@ -2246,8 +2232,8 @@
         "actions_90d": {
           "up": 0,
           "down": 0,
-          "other": 5,
-          "total": 5
+          "other": 4,
+          "total": 4
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-02-03",
@@ -2324,12 +2310,12 @@
           "strong_sell": 1,
           "total": 31
         },
-        "downgrade_90d_pct": 7.7,
+        "downgrade_90d_pct": 8.3,
         "actions_90d": {
           "up": 1,
           "down": 1,
-          "other": 11,
-          "total": 13
+          "other": 10,
+          "total": 12
         },
         "recent_downgrades": [
           {
@@ -2401,8 +2387,8 @@
         "actions_90d": {
           "up": 0,
           "down": 0,
-          "other": 3,
-          "total": 3
+          "other": 2,
+          "total": 2
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-02-25",
@@ -2535,8 +2521,8 @@
         "actions_90d": {
           "up": 0,
           "down": 0,
-          "other": 21,
-          "total": 21
+          "other": 12,
+          "total": 12
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-02-25",
@@ -2666,9 +2652,9 @@
         "next_earnings_date": "2027-03-25",
         "days_to_earnings": 93,
         "earnings_is_estimate": true,
-        "target_mean": 46.0638,
-        "target_high": 61.9764,
-        "target_low": 22.9934,
+        "target_mean": 46.0599,
+        "target_high": 61.9711,
+        "target_low": 22.9914,
         "upside_pct": 30.5
       },
       "weekly": null,
