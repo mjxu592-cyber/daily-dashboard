@@ -1,7 +1,7 @@
 {
   "recent_days": 1,
   "win_lookback_days": 1095,
-  "updated_at": "2026-12-22 20:13:23",
+  "updated_at": "2026-12-22 20:21:53",
   "total_watchlist": 379,
   "success_count": 379,
   "error_count": 0,
@@ -18,8 +18,8 @@
       "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-22",
-      "last_close": 27836.5,
-      "chg_pct": -1.21,
+      "last_close": 27838.75,
+      "chg_pct": -1.2,
       "bull_stack": false,
       "long_win": {
         "win_pct": 85.2,
@@ -42,8 +42,47 @@
           "early"
         ],
         "count": 1,
-        "signal_close": 27836.5,
+        "signal_close": 27838.75,
         "stop_price": 28342.25
+      }
+    },
+    {
+      "ticker": "TAIEX",
+      "name": "台湾加权指数",
+      "category": "index_etf",
+      "market": "TW",
+      "sector": "大盘指数",
+      "tv_symbol": "TWSE:TAIEX",
+      "analyst": null,
+      "weekly": null,
+      "bars": 1000,
+      "last_date": "2026-12-22",
+      "last_close": 38667.4883,
+      "chg_pct": -2.16,
+      "bull_stack": false,
+      "long_win": {
+        "win_pct": 66.7,
+        "total": 18,
+        "wins": 12,
+        "early_stops": 6
+      },
+      "short_win": {
+        "win_pct": 57.1,
+        "total": 28,
+        "wins": 16,
+        "early_stops": 12
+      },
+      "long_recent": null,
+      "short_recent": {
+        "offset": 0,
+        "freshness": "T0",
+        "date": "2026-12-22",
+        "tags": [
+          "support"
+        ],
+        "count": 1,
+        "signal_close": 38667.4883,
+        "stop_price": 39621.1992
       }
     },
     {
@@ -1935,9 +1974,9 @@
       "chg_pct": 2.95,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 66.7,
-        "total": 12,
-        "wins": 8,
+        "win_pct": 69.2,
+        "total": 13,
+        "wins": 9,
         "early_stops": 4
       },
       "short_win": {
