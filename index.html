@@ -238,6 +238,149 @@
       display: inline-block;
     }
 
+    .icon-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      width: 31px;
+      height: 31px;
+      border-radius: 7px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      transition: all 0.15s;
+    }
+    .icon-btn:hover {
+      color: var(--text);
+      border-color: #cbd5e1;
+      background: #f3f4f6;
+    }
+
+    .modal-mask {
+      position: fixed;
+      inset: 0;
+      z-index: 10000;
+      background: rgba(15, 23, 42, 0.45);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-mask.open {
+      display: flex;
+    }
+    .modal-box {
+      width: 100%;
+      max-width: 400px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: 0 20px 44px rgba(15, 23, 42, 0.22);
+      padding: 18px 20px;
+    }
+    .modal-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+    .modal-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      line-height: 1.5;
+    }
+    .modal-field {
+      margin-bottom: 11px;
+    }
+    .modal-field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+    .modal-field input {
+      width: 100%;
+      padding: 7px 10px;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      font-size: 13px;
+      outline: none;
+      background: #fafafa;
+      color: var(--text);
+    }
+    .modal-field input:focus {
+      border-color: #6b7280;
+      background: #ffffff;
+    }
+    .modal-err {
+      font-size: 12px;
+      color: #b91c1c;
+      margin-bottom: 10px;
+      display: none;
+    }
+    .modal-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .modal-actions-right {
+      display: inline-flex;
+      gap: 8px;
+    }
+    .btn-ghost {
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text-muted);
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    .btn-ghost:hover {
+      color: var(--text);
+      background: #f3f4f6;
+    }
+    .btn-link {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 12px;
+      cursor: pointer;
+      padding: 4px 2px;
+      text-decoration: underline;
+    }
+    .btn-link:hover {
+      color: var(--text);
+    }
+
+    .toast {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 10001;
+      background: #111827;
+      color: #ffffff;
+      font-size: 12.5px;
+      padding: 9px 14px;
+      border-radius: 8px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.25);
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: opacity 0.18s, transform 0.18s;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
     @keyframes spin {
       to { transform: rotate(360deg); }
     }
@@ -775,6 +918,7 @@
           <span class="spinner"></span>
           <span id="refresh-label">手动刷新</span>
         </button>
+        <button id="cloud-cfg-btn" class="icon-btn" style="display:none" onclick="openCloudModal()" title="配置云端刷新仓库与 Token">⚙</button>
       </div>
     </div>
 
@@ -809,6 +953,30 @@
     </div>
   </div>
   <div id="risk-popover" class="risk-popover"></div>
+  <div id="cloud-modal" class="modal-mask" onclick="if(event.target===this) closeCloudModal()">
+    <div class="modal-box">
+      <div class="modal-title">云端扫描刷新配置</div>
+      <div class="modal-desc">仅保存在当前浏览器本地（localStorage），不写入网页源码。配置后点击「云端刷新」即可触发私有仓库 GitHub Actions 重扫。</div>
+      <div class="modal-field">
+        <label for="cfg-repo">私有策略仓库（owner/repo）</label>
+        <input id="cfg-repo" type="text" placeholder="例如 username/daily-dashboard-engine" autocomplete="off" />
+      </div>
+      <div class="modal-field">
+        <label for="cfg-token">GitHub Token（仅需 Actions 读写权限）</label>
+        <input id="cfg-token" type="password" placeholder="github_pat_..." autocomplete="off" />
+      </div>
+      <div id="cfg-err" class="modal-err"></div>
+      <div class="modal-actions">
+        <button class="btn-link" onclick="reloadStaticOnly()">仅重载当前数据</button>
+        <div class="modal-actions-right">
+          <button class="btn-ghost" onclick="clearCloudConfig()">清除</button>
+          <button class="btn-ghost" onclick="closeCloudModal()">取消</button>
+          <button class="refresh-btn" onclick="saveAndTriggerCloud()">保存并刷新</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="toast" class="toast"></div>
 
   <script>
     const SIGNAL_META = {
@@ -1401,9 +1569,232 @@
       }).join('');
     }
 
+    let cloudRunning = false;
+    let toastTimer = null;
+    const CLOUD_CFG_KEY = 'daily_dashboard_cloud_cfg_v1';
+
+    function showToast(msg, ms = 3200) {
+      const el = document.getElementById('toast');
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add('show');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), ms);
+    }
+
+    function getCloudConfig() {
+      try {
+        const raw = localStorage.getItem(CLOUD_CFG_KEY);
+        if (!raw) return null;
+        const obj = JSON.parse(raw);
+        if (obj && obj.repo && obj.token) return obj;
+      } catch (e) {}
+      return null;
+    }
+
+    function normalizeRepoInput(raw) {
+      return String(raw || '')
+        .trim()
+        .replace(/^https?:\/\/github\.com\//i, '')
+        .replace(/\.git$/i, '')
+        .replace(/^\/+|\/+$/g, '');
+    }
+
+    function openCloudModal(errMsg) {
+      const modal = document.getElementById('cloud-modal');
+      const repoEl = document.getElementById('cfg-repo');
+      const tokEl = document.getElementById('cfg-token');
+      const errEl = document.getElementById('cfg-err');
+      const cfg = getCloudConfig();
+      repoEl.value = cfg ? cfg.repo : '';
+      tokEl.value = cfg ? cfg.token : '';
+      if (errMsg) {
+        errEl.textContent = errMsg;
+        errEl.style.display = 'block';
+      } else {
+        errEl.textContent = '';
+        errEl.style.display = 'none';
+      }
+      modal.classList.add('open');
+      setTimeout(() => (repoEl.value ? tokEl : repoEl).focus(), 40);
+    }
+
+    function closeCloudModal() {
+      document.getElementById('cloud-modal').classList.remove('open');
+    }
+
+    function clearCloudConfig() {
+      try { localStorage.removeItem(CLOUD_CFG_KEY); } catch (e) {}
+      document.getElementById('cfg-repo').value = '';
+      document.getElementById('cfg-token').value = '';
+      showToast('已清除本浏览器保存的云端配置');
+      closeCloudModal();
+    }
+
+    async function reloadStaticOnly() {
+      closeCloudModal();
+      const btn = document.getElementById('refresh-btn');
+      const lbl = document.getElementById('refresh-label');
+      btn.disabled = true;
+      btn.classList.add('loading');
+      lbl.textContent = '重新加载...';
+      try {
+        await loadStaticData();
+        showToast('已重新加载最新静态数据');
+      } catch (e) {
+        showToast('加载失败，请稍后重试');
+      } finally {
+        btn.disabled = false;
+        btn.classList.remove('loading');
+        lbl.textContent = '云端刷新';
+      }
+    }
+
+    async function saveAndTriggerCloud() {
+      const repo = normalizeRepoInput(document.getElementById('cfg-repo').value);
+      const token = document.getElementById('cfg-token').value.trim();
+      const errEl = document.getElementById('cfg-err');
+      if (!repo || !repo.includes('/')) {
+        errEl.textContent = '请填写正确的仓库名，格式为 owner/repo';
+        errEl.style.display = 'block';
+        return;
+      }
+      if (!token) {
+        errEl.textContent = '请粘贴具备 Actions 读写权限的 GitHub Token';
+        errEl.style.display = 'block';
+        return;
+      }
+      try {
+        localStorage.setItem(CLOUD_CFG_KEY, JSON.stringify({ repo, token }));
+      } catch (e) {}
+      closeCloudModal();
+      await runCloudRefresh({ repo, token });
+    }
+
+    function setCloudBtn(loading, text) {
+      const btn = document.getElementById('refresh-btn');
+      const lbl = document.getElementById('refresh-label');
+      btn.disabled = loading;
+      btn.classList.toggle('loading', loading);
+      lbl.textContent = text;
+    }
+
+    async function runCloudRefresh(cfg) {
+      if (cloudRunning) return;
+      cloudRunning = true;
+      const prevUpdated = payload ? payload.updated_at : null;
+      const dispatchTs = Date.now();
+      const headers = {
+        'Authorization': `Bearer ${cfg.token}`,
+        'Accept': 'application/vnd.github+json',
+        'X-GitHub-Api-Version': '2022-11-28',
+        'Content-Type': 'application/json',
+      };
+
+      setCloudBtn(true, '正在触发云端...');
+      try {
+        const res = await fetch(
+          `https://api.github.com/repos/${cfg.repo}/actions/workflows/scan.yml/dispatches`,
+          { method: 'POST', headers, body: JSON.stringify({ ref: 'main' }) }
+        );
+        if (!res.ok) {
+          cloudRunning = false;
+          setCloudBtn(false, '云端刷新');
+          if (res.status === 401 || res.status === 403) {
+            openCloudModal(`Token 鉴权失败 (HTTP ${res.status})，请确认已开启 Actions: Read and write 权限。`);
+          } else if (res.status === 404) {
+            openCloudModal(`未找到 ${cfg.repo} 或 scan.yml，请检查私有仓库名。`);
+          } else {
+            showToast(`触发云端刷新失败 (HTTP ${res.status})`);
+          }
+          return;
+        }
+
+        showToast('已触发云端全量扫描，预计约 1–2 分钟完成');
+        setCloudBtn(true, '云端排队中...');
+
+        // 轮询 GitHub Actions 运行状态
+        let runCompleted = false;
+        let runConclusion = null;
+        const maxActionWait = 10 * 60 * 1000;
+        while (Date.now() - dispatchTs < maxActionWait) {
+          await new Promise(r => setTimeout(r, 4000));
+          const elapsed = Math.floor((Date.now() - dispatchTs) / 1000);
+          try {
+            const rr = await fetch(
+              `https://api.github.com/repos/${cfg.repo}/actions/workflows/scan.yml/runs?event=workflow_dispatch&per_page=5&t=${Date.now()}`,
+              { headers: { 'Authorization': headers.Authorization, 'Accept': headers.Accept }, cache: 'no-store' }
+            );
+            if (rr.ok) {
+              const rj = await rr.json();
+              const runs = rj.workflow_runs || [];
+              const match = runs.find(r => Date.parse(r.created_at) >= dispatchTs - 20000);
+              if (match) {
+                if (match.status === 'completed') {
+                  runCompleted = true;
+                  runConclusion = match.conclusion;
+                  break;
+                } else if (match.status === 'in_progress') {
+                  setCloudBtn(true, `云端扫描中 ${elapsed}s`);
+                } else {
+                  setCloudBtn(true, `云端排队中 ${elapsed}s`);
+                }
+              } else {
+                setCloudBtn(true, `云端启动中 ${elapsed}s`);
+              }
+            }
+          } catch (e) {}
+        }
+
+        if (!runCompleted) {
+          showToast('云端扫描等待超时，可稍后点击重新加载查看');
+          return;
+        }
+        if (runConclusion !== 'success') {
+          showToast(`云端扫描未成功（状态: ${runConclusion || 'unknown'}），请查看私有仓库 Actions 日志`, 5000);
+          return;
+        }
+
+        // 等待 GitHub Pages 静态部署生效（约 15-40 秒）
+        setCloudBtn(true, '等待网页同步...');
+        const deployStart = Date.now();
+        let updated = false;
+        while (Date.now() - deployStart < 120000) {
+          await new Promise(r => setTimeout(r, 4000));
+          try {
+            const dr = await fetch(`./data/scan_result.json?t=${Date.now()}`, { cache: 'no-store' });
+            if (dr.ok) {
+              const fresh = await dr.json();
+              if (!prevUpdated || fresh.updated_at !== prevUpdated) {
+                payload = fresh;
+                renderMeta();
+                render();
+                updated = true;
+                break;
+              }
+            }
+          } catch (e) {}
+        }
+        if (updated) {
+          showToast(`云端刷新完成（更新于 ${payload.updated_at.slice(5, 16)}）`, 4000);
+        } else {
+          await loadStaticData();
+          showToast('云端扫描已完成，GitHub Pages 缓存可能稍后生效');
+        }
+      } catch (e) {
+        showToast('连接 GitHub API 失败，请检查网络');
+      } finally {
+        cloudRunning = false;
+        setCloudBtn(false, '云端刷新');
+      }
+    }
+
     function applyStatus(st) {
       const btn = document.getElementById('refresh-btn');
       const lbl = document.getElementById('refresh-label');
+      const cfgBtn = document.getElementById('cloud-cfg-btn');
+      if (cfgBtn) cfgBtn.style.display = isStaticMode ? 'inline-flex' : 'none';
+      if (cloudRunning) return;
       if (st && st.scanning) {
         btn.disabled = true;
         btn.classList.add('loading');
@@ -1412,7 +1803,7 @@
       } else {
         btn.disabled = false;
         btn.classList.remove('loading');
-        lbl.textContent = isStaticMode ? '重新加载' : '手动刷新';
+        lbl.textContent = isStaticMode ? '云端刷新' : '手动刷新';
       }
     }
 
@@ -1501,15 +1892,12 @@
 
     async function triggerRefresh() {
       if (isStaticMode) {
-        const btn = document.getElementById('refresh-btn');
-        btn.disabled = true;
-        btn.classList.add('loading');
-        try {
-          await loadStaticData();
-        } finally {
-          btn.disabled = false;
-          btn.classList.remove('loading');
+        const cfg = getCloudConfig();
+        if (!cfg) {
+          openCloudModal();
+          return;
         }
+        await runCloudRefresh(cfg);
         return;
       }
       try {
