@@ -478,31 +478,151 @@
       display: inline-flex;
       flex-direction: column;
       align-items: flex-end;
-      gap: 2px;
+      gap: 3px;
       cursor: help;
     }
-    .rec-badge {
+    .risk-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .risk-chip {
       display: inline-block;
       font-size: 11px;
-      font-weight: 700;
-      padding: 1px 7px;
-      border-radius: 5px;
+      font-weight: 600;
+      padding: 1px 6px;
+      border-radius: 4px;
       line-height: 1.45;
+      font-variant-numeric: tabular-nums;
       letter-spacing: 0.01em;
     }
-    .rec-strong_buy { background: #dcfce7; color: #166534; }
-    .rec-buy { background: #ecfdf5; color: #047857; }
-    .rec-hold { background: #f3f4f6; color: #4b5563; }
-    .rec-sell { background: #ffedd5; color: #c2410c; }
-    .rec-strong_sell { background: #fee2e2; color: #b91c1c; }
-
-    .target-sub {
+    .risk-ok {
+      background: #f3f4f6;
+      color: #6b7280;
+    }
+    .risk-warn {
+      background: #fffbeb;
+      color: #b45309;
+      border: 1px solid #fde68a;
+    }
+    .risk-high {
+      background: #fee2e2;
+      color: #b91c1c;
+      border: 1px solid #fecaca;
+    }
+    .earn-sub {
       font-size: 11.5px;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.35;
+    }
+    .earn-urgent {
+      display: inline-block;
+      background: #fee2e2;
+      color: #b91c1c;
+      font-weight: 700;
+      padding: 0 6px;
+      border-radius: 4px;
+    }
+    .earn-soon {
+      color: #b45309;
+      font-weight: 600;
+    }
+    .earn-calm {
+      color: var(--text-muted);
+    }
+
+    .risk-popover {
+      position: fixed;
+      z-index: 9999;
+      pointer-events: none;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.12s ease;
+      width: 288px;
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14), 0 2px 6px rgba(15, 23, 42, 0.06);
+      padding: 11px 13px;
+      text-align: left;
+      color: var(--text);
+      font-size: 12px;
+      line-height: 1.5;
+      white-space: normal;
+    }
+    .risk-popover.show {
+      opacity: 1;
+      visibility: visible;
+    }
+    .pop-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 7px;
+      margin-bottom: 8px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+    .pop-title {
+      font-weight: 700;
+      font-size: 13px;
+      color: var(--text);
+    }
+    .pop-sub {
+      font-size: 11px;
+      color: var(--text-faint);
+    }
+    .pop-sec {
+      margin-bottom: 8px;
+    }
+    .pop-sec:last-child {
+      margin-bottom: 0;
+    }
+    .pop-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-bottom: 3px;
+    }
+    .pop-label strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+    .pop-bar {
+      display: flex;
+      height: 6px;
+      border-radius: 99px;
+      overflow: hidden;
+      background: #f3f4f6;
+      margin: 4px 0 5px;
+    }
+    .pop-bar-sb { background: #16a34a; }
+    .pop-bar-b  { background: #4ade80; }
+    .pop-bar-h  { background: #d1d5db; }
+    .pop-bar-s  { background: #fb923c; }
+    .pop-bar-ss { background: #ef4444; }
+    .pop-meta {
+      font-size: 11px;
       color: var(--text-muted);
       font-variant-numeric: tabular-nums;
     }
-    .upside-up { color: var(--up); font-weight: 600; margin-left: 4px; }
-    .upside-down { color: var(--down); font-weight: 600; margin-left: 4px; }
+    .pop-dg-list {
+      margin-top: 4px;
+      padding-left: 0;
+      list-style: none;
+      font-size: 11px;
+      color: #991b1b;
+    }
+    .pop-dg-list li {
+      padding: 1px 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .pop-val-warn { color: #b45309; font-weight: 600; }
+    .pop-val-high { color: #b91c1c; font-weight: 700; }
+    .pop-val-up { color: var(--up); font-weight: 600; }
+    .pop-val-down { color: var(--down); font-weight: 600; }
 
     .empty-state {
       text-align: center;
@@ -670,7 +790,7 @@
               <th data-col="bull" class="center" onclick="setSort('bull')">多头排列<span class="sort-arrow"></span></th>
               <th data-col="weekly" onclick="setSort('weekly')">周线<span class="sort-arrow"></span></th>
               <th data-col="chg" class="num" onclick="setSort('chg')">收盘 / 止损幅度<span class="sort-arrow"></span></th>
-              <th data-col="analyst" class="num" onclick="setSort('analyst')">评级 / 目标价<span class="sort-arrow"></span></th>
+              <th data-col="analyst" class="num" onclick="setSort('analyst')" title="卖方 Sell 占比 / 近90天下调占比 / 距下一财报日（点击按风险排序）">卖方 / 财报<span class="sort-arrow"></span></th>
             </tr>
           </thead>
           <tbody id="table-body">
@@ -688,6 +808,7 @@
       <div id="schedule-note">胜率窗口: 近3年 · 自动刷新: 每日 09:00 / 16:30</div>
     </div>
   </div>
+  <div id="risk-popover" class="risk-popover"></div>
 
   <script>
     const SIGNAL_META = {
@@ -707,6 +828,181 @@
     let currentPage = 1;
     let pageSize = 30;
     let pollTimer = null;
+    let itemMapByTicker = new Map();
+
+    function escHtml(s) {
+      return String(s ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function fmtPctShort(v) {
+      if (v === null || v === undefined || Number.isNaN(v)) return '—';
+      return Number.isInteger(v) ? `${v}%` : `${v.toFixed(1)}%`;
+    }
+
+    function getDaysToEarnings(an) {
+      if (!an) return null;
+      if (an.next_earnings_date) {
+        const parts = an.next_earnings_date.split('-').map(Number);
+        if (parts.length === 3) {
+          const target = new Date(parts[0], parts[1] - 1, parts[2]);
+          const now = new Date();
+          const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+          const diff = Math.round((target - today) / 86400000);
+          return diff >= 0 ? diff : null;
+        }
+      }
+      return (an.days_to_earnings !== null && an.days_to_earnings !== undefined && an.days_to_earnings >= 0)
+        ? an.days_to_earnings
+        : null;
+    }
+
+    function analystRiskScore(an) {
+      if (!an) return null;
+      const hasSell = an.sell_pct !== null && an.sell_pct !== undefined;
+      const hasDown = an.downgrade_90d_pct !== null && an.downgrade_90d_pct !== undefined;
+      const dEarn = getDaysToEarnings(an);
+      if (!hasSell && !hasDown && dEarn === null) return null;
+      const sVal = hasSell ? an.sell_pct : 0;
+      const dVal = hasDown ? an.downgrade_90d_pct : 0;
+      // 综合风险分：Sell占比 + 近90天下调占比；分歧相同则财报越近越靠前
+      const earnTie = dEarn !== null ? Math.max(0, 1000 - dEarn) * 0.0001 : 0;
+      return sVal + dVal + earnTie;
+    }
+
+    function buildRiskPopoverHtml(item) {
+      const an = item.analyst;
+      if (!an) return '';
+      const dEarn = getDaysToEarnings(an);
+      const parts = [];
+      parts.push(`<div class="pop-head"><span class="pop-title">${escHtml(item.ticker)}</span><span class="pop-sub">卖方风险与财报</span></div>`);
+
+      // 1. 评级分布
+      if (an.rating_breakdown && an.rating_breakdown.total > 0) {
+        const b = an.rating_breakdown;
+        const tot = b.total;
+        const w = n => (n * 100 / tot).toFixed(1);
+        const sCls = an.sell_pct >= 10 ? 'pop-val-high' : (an.sell_pct > 0 ? 'pop-val-warn' : '');
+        parts.push(`
+          <div class="pop-sec">
+            <div class="pop-label">
+              <span>Sell 占比（${an.sell_count}/${tot} 位）</span>
+              <strong class="${sCls}">${fmtPctShort(an.sell_pct)}</strong>
+            </div>
+            <div class="pop-bar">
+              <div class="pop-bar-sb" style="width:${w(b.strong_buy)}%"></div>
+              <div class="pop-bar-b"  style="width:${w(b.buy)}%"></div>
+              <div class="pop-bar-h"  style="width:${w(b.hold)}%"></div>
+              <div class="pop-bar-s"  style="width:${w(b.sell)}%"></div>
+              <div class="pop-bar-ss" style="width:${w(b.strong_sell)}%"></div>
+            </div>
+            <div class="pop-meta">强买 ${b.strong_buy} · 买 ${b.buy} · 持有 ${b.hold} · 卖 ${b.sell} · 强卖 ${b.strong_sell}</div>
+          </div>
+        `);
+      }
+
+      // 2. 近 90 天评级变动
+      if (an.actions_90d && an.actions_90d.total > 0) {
+        const a = an.actions_90d;
+        const dCls = an.downgrade_90d_pct >= 15 ? 'pop-val-high' : (an.downgrade_90d_pct > 0 ? 'pop-val-warn' : '');
+        let dgHtml = '';
+        if (an.recent_downgrades && an.recent_downgrades.length) {
+          dgHtml = '<ul class="pop-dg-list">' + an.recent_downgrades.map(g => {
+            const grade = g.from && g.to ? `${g.from} → ${g.to}` : (g.to || '下调');
+            return `<li>• ${escHtml(g.date.slice(5))} ${escHtml(g.firm || '机构')}: ${escHtml(grade)}</li>`;
+          }).join('') + '</ul>';
+        }
+        parts.push(`
+          <div class="pop-sec">
+            <div class="pop-label">
+              <span>近90天下调占比（${a.down}/${a.total} 次）</span>
+              <strong class="${dCls}">${fmtPctShort(an.downgrade_90d_pct)}</strong>
+            </div>
+            <div class="pop-meta">上调 ${a.up} · 下调 ${a.down} · 维持/其他 ${a.other}</div>
+            ${dgHtml}
+          </div>
+        `);
+      } else {
+        parts.push(`
+          <div class="pop-sec">
+            <div class="pop-label"><span>近90天机构变动</span><span class="pop-sub">暂无记录</span></div>
+          </div>
+        `);
+      }
+
+      // 3. 下一个财报日
+      if (dEarn !== null && an.next_earnings_date) {
+        const eCls = dEarn <= 7 ? 'pop-val-high' : (dEarn <= 14 ? 'pop-val-warn' : '');
+        const estTxt = an.earnings_is_estimate ? '预计' : '已确认';
+        const dayTxt = dEarn === 0 ? '今日发布' : `距今 ${dEarn} 天`;
+        parts.push(`
+          <div class="pop-sec">
+            <div class="pop-label">
+              <span>下一财报日（${estTxt}）</span>
+              <strong class="${eCls}">${escHtml(an.next_earnings_date)} · ${dayTxt}</strong>
+            </div>
+          </div>
+        `);
+      }
+
+      // 4. 目标价补充
+      if (an.target_mean !== null && an.target_mean !== undefined) {
+        const upStr = (an.upside_pct !== null && an.upside_pct !== undefined)
+          ? `<span class="${an.upside_pct >= 0 ? 'pop-val-up' : 'pop-val-down'}">${an.upside_pct >= 0 ? '+' : ''}${an.upside_pct.toFixed(1)}%</span>`
+          : '';
+        const rng = (an.target_low !== null && an.target_high !== null)
+          ? `<div class="pop-meta">区间 ${fmtPrice(an.target_low)} – ${fmtPrice(an.target_high)}</div>`
+          : '';
+        parts.push(`
+          <div class="pop-sec">
+            <div class="pop-label">
+              <span>1年一致目标价</span>
+              <strong>${fmtPrice(an.target_mean)} ${upStr}</strong>
+            </div>
+            ${rng}
+          </div>
+        `);
+      }
+      return parts.join('');
+    }
+
+    function showRiskPopover(el, ticker) {
+      const item = itemMapByTicker.get(ticker);
+      const pop = document.getElementById('risk-popover');
+      if (!item || !item.analyst || !pop) return;
+      const html = buildRiskPopoverHtml(item);
+      if (!html) return;
+      pop.innerHTML = html;
+      pop.classList.add('show');
+
+      const rect = el.getBoundingClientRect();
+      const popW = pop.offsetWidth || 288;
+      const popH = pop.offsetHeight || 180;
+      const margin = 10;
+
+      let left = rect.left - popW - 10;
+      if (left < margin) {
+        left = Math.min(window.innerWidth - popW - margin, rect.right + 10);
+      }
+      let top = rect.top + rect.height / 2 - popH / 2;
+      if (top < margin) top = margin;
+      if (top + popH > window.innerHeight - margin) {
+        top = Math.max(margin, window.innerHeight - popH - margin);
+      }
+      pop.style.left = `${Math.round(left)}px`;
+      pop.style.top = `${Math.round(top)}px`;
+    }
+
+    function hideRiskPopover() {
+      const pop = document.getElementById('risk-popover');
+      if (pop) pop.classList.remove('show');
+    }
+
+    window.addEventListener('scroll', hideRiskPopover, { passive: true });
 
     const APAC_MARKETS = new Set(['JP', 'KR', 'TW', 'IN']);
     const REGION_KEYS = ['all', 'US', 'CN', 'HK', 'APAC', 'CRYPTO'];
@@ -934,14 +1230,14 @@
       } else if (sortCol === 'chg') {
         cmp = (a.chg_pct ?? -999) - (b.chg_pct ?? -999);
       } else if (sortCol === 'analyst') {
-        const ua = a.analyst ? a.analyst.upside_pct : null;
-        const ub = b.analyst ? b.analyst.upside_pct : null;
-        const aNull = ua === null || ua === undefined;
-        const bNull = ub === null || ub === undefined;
+        const ra = analystRiskScore(a.analyst);
+        const rb = analystRiskScore(b.analyst);
+        const aNull = ra === null;
+        const bNull = rb === null;
         if (aNull && bNull) return a.ticker.localeCompare(b.ticker);
         if (aNull) return 1;
         if (bNull) return -1;
-        cmp = ua - ub;
+        cmp = ra - rb;
       }
 
       if (cmp !== 0) return cmp * mul;
@@ -959,6 +1255,8 @@
       }
 
       const items = payload.items;
+      itemMapByTicker = new Map(items.map(it => [it.ticker, it]));
+      hideRiskPopover();
       const q = document.getElementById('search-input').value.trim().toLowerCase();
 
       // 更新顶部计数
@@ -1053,23 +1351,28 @@
         let analystHtml = `<span class="sig-none">—</span>`;
         if (item.analyst) {
           const an = item.analyst;
-          const badgeHtml = an.rec_label
-            ? `<span class="rec-badge rec-${an.rec_key || 'hold'}">${an.rec_label}</span>`
-            : '';
-          let targetLine = '';
-          if (an.target_mean !== null && an.target_mean !== undefined) {
-            const upStr = an.upside_pct !== null && an.upside_pct !== undefined
-              ? `<span class="${an.upside_pct >= 0 ? 'upside-up' : 'upside-down'}">${an.upside_pct >= 0 ? '+' : ''}${an.upside_pct.toFixed(1)}%</span>`
-              : '';
-            targetLine = `<span class="target-sub">${fmtPrice(an.target_mean)}${upStr}</span>`;
+          const chips = [];
+          if (an.sell_pct !== null && an.sell_pct !== undefined) {
+            const cls = an.sell_pct >= 10 ? 'risk-high' : (an.sell_pct > 0 ? 'risk-warn' : 'risk-ok');
+            chips.push(`<span class="risk-chip ${cls}">空 ${fmtPctShort(an.sell_pct)}</span>`);
           }
-          const tipParts = [];
-          if (an.n_analysts) tipParts.push(`${an.n_analysts}位分析师覆盖`);
-          if (an.rec_mean) tipParts.push(`评分 ${an.rec_mean}`);
-          if (an.target_low !== null && an.target_high !== null) {
-            tipParts.push(`1年目标价区间 ${fmtPrice(an.target_low)}–${fmtPrice(an.target_high)}`);
+          if (an.downgrade_90d_pct !== null && an.downgrade_90d_pct !== undefined) {
+            const cls = an.downgrade_90d_pct >= 15 ? 'risk-high' : (an.downgrade_90d_pct > 0 ? 'risk-warn' : 'risk-ok');
+            chips.push(`<span class="risk-chip ${cls}">降 ${fmtPctShort(an.downgrade_90d_pct)}</span>`);
           }
-          analystHtml = `<div class="analyst-cell" title="${tipParts.join(' · ') || '分析师一致预期'}">${badgeHtml}${targetLine}</div>`;
+          const topLine = chips.length ? `<div class="risk-row">${chips.join('')}</div>` : '';
+
+          let earnLine = '';
+          const dEarn = getDaysToEarnings(an);
+          if (dEarn !== null) {
+            const eCls = dEarn <= 7 ? 'earn-urgent' : (dEarn <= 14 ? 'earn-soon' : 'earn-calm');
+            const eTxt = dEarn === 0 ? '今日财报' : `财报 ${dEarn}天`;
+            earnLine = `<span class="earn-sub ${eCls}">${eTxt}</span>`;
+          }
+
+          if (topLine || earnLine) {
+            analystHtml = `<div class="analyst-cell" onmouseenter="showRiskPopover(this, '${escHtml(item.ticker)}')" onmouseleave="hideRiskPopover()">${topLine}${earnLine}</div>`;
+          }
         }
 
         const showSubName = (item.market !== 'US' || item.category === 'index_etf') && item.name;
