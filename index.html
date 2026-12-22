@@ -790,7 +790,7 @@
               <th data-col="bull" class="center" onclick="setSort('bull')">多头排列<span class="sort-arrow"></span></th>
               <th data-col="weekly" onclick="setSort('weekly')">周线<span class="sort-arrow"></span></th>
               <th data-col="chg" class="num" onclick="setSort('chg')">收盘 / 止损幅度<span class="sort-arrow"></span></th>
-              <th data-col="analyst" class="num" onclick="setSort('analyst')" title="卖方 Sell 占比 / 近90天下调占比 / 距下一财报日（点击按风险排序）">卖方 / 财报<span class="sort-arrow"></span></th>
+              <th data-col="analyst" class="num" onclick="setSort('analyst')" title="卖方 Sell 占比 / 近90天下调占比 / 距下一财报日（点击按风险排序）">基本面<span class="sort-arrow"></span></th>
             </tr>
           </thead>
           <tbody id="table-body">
@@ -879,7 +879,7 @@
       if (!an) return '';
       const dEarn = getDaysToEarnings(an);
       const parts = [];
-      parts.push(`<div class="pop-head"><span class="pop-title">${escHtml(item.ticker)}</span><span class="pop-sub">卖方风险与财报</span></div>`);
+      parts.push(`<div class="pop-head"><span class="pop-title">${escHtml(item.ticker)}</span><span class="pop-sub">基本面与财报</span></div>`);
 
       // 1. 评级分布
       if (an.rating_breakdown && an.rating_breakdown.total > 0) {
