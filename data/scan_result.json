@@ -1,7 +1,7 @@
 {
   "recent_days": 1,
   "win_lookback_days": 1095,
-  "updated_at": "2026-12-22 18:22:31",
+  "updated_at": "2026-12-22 18:26:00",
   "total_watchlist": 379,
   "success_count": 379,
   "error_count": 0,
@@ -18,8 +18,8 @@
       "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-22",
-      "last_close": 27846.25,
-      "chg_pct": -1.18,
+      "last_close": 27850.0,
+      "chg_pct": -1.16,
       "bull_stack": false,
       "long_win": {
         "win_pct": 85.2,
@@ -42,7 +42,7 @@
           "early"
         ],
         "count": 1,
-        "signal_close": 27846.25,
+        "signal_close": 27850.0,
         "stop_price": 28342.25
       }
     },
@@ -934,9 +934,9 @@
         "early_stops": 3
       },
       "short_win": {
-        "win_pct": 60.0,
-        "total": 30,
-        "wins": 18,
+        "win_pct": 61.3,
+        "total": 31,
+        "wins": 19,
         "early_stops": 12
       },
       "long_recent": null,
