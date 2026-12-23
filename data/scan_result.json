@@ -1,7 +1,7 @@
 {
   "recent_days": 1,
   "win_lookback_days": 1095,
-  "updated_at": "2026-12-23 09:24:18",
+  "updated_at": "2026-12-23 09:19:32",
   "total_watchlist": 379,
   "success_count": 379,
   "error_count": 0,
@@ -18,8 +18,8 @@
       "weekly": null,
       "bars": 1000,
       "last_date": "2026-12-22",
-      "last_close": 27842.0,
-      "chg_pct": -1.19,
+      "last_close": 27822.75,
+      "chg_pct": -1.26,
       "bull_stack": false,
       "long_win": {
         "win_pct": 85.2,
@@ -42,47 +42,8 @@
           "early"
         ],
         "count": 1,
-        "signal_close": 27842.0,
+        "signal_close": 27822.75,
         "stop_price": 28342.25
-      }
-    },
-    {
-      "ticker": "TAIEX",
-      "name": "台湾加权指数",
-      "category": "index_etf",
-      "market": "TW",
-      "sector": "大盘指数",
-      "tv_symbol": "TWSE:TAIEX",
-      "analyst": null,
-      "weekly": null,
-      "bars": 1000,
-      "last_date": "2026-12-23",
-      "last_close": 38482.0195,
-      "chg_pct": -2.63,
-      "bull_stack": false,
-      "long_win": {
-        "win_pct": 66.7,
-        "total": 18,
-        "wins": 12,
-        "early_stops": 6
-      },
-      "short_win": {
-        "win_pct": 57.1,
-        "total": 28,
-        "wins": 16,
-        "early_stops": 12
-      },
-      "long_recent": null,
-      "short_recent": {
-        "offset": 0,
-        "freshness": "T0",
-        "date": "2026-12-23",
-        "tags": [
-          "support"
-        ],
-        "count": 1,
-        "signal_close": 38482.0195,
-        "stop_price": 39621.1992
       }
     },
     {
@@ -100,16 +61,16 @@
       "chg_pct": 1.82,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 68.8,
-        "total": 16,
+        "win_pct": 64.7,
+        "total": 17,
         "wins": 11,
-        "early_stops": 5
+        "early_stops": 6
       },
       "short_win": {
-        "win_pct": 59.0,
-        "total": 39,
+        "win_pct": 60.5,
+        "total": 38,
         "wins": 23,
-        "early_stops": 16
+        "early_stops": 15
       },
       "long_recent": {
         "offset": 0,
@@ -511,9 +472,9 @@
         "next_earnings_date": "2027-03-31",
         "days_to_earnings": 98,
         "earnings_is_estimate": true,
-        "target_mean": 20.4944,
-        "target_high": 32.7875,
-        "target_low": 7.9449,
+        "target_mean": 20.4933,
+        "target_high": 32.7856,
+        "target_low": 7.9445,
         "upside_pct": 145.4
       },
       "weekly": null,
@@ -570,8 +531,8 @@
         "actions_90d": {
           "up": 2,
           "down": 0,
-          "other": 28,
-          "total": 30
+          "other": 32,
+          "total": 34
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-02-02",
@@ -632,12 +593,12 @@
           "strong_sell": 0,
           "total": 32
         },
-        "downgrade_90d_pct": 18.2,
+        "downgrade_90d_pct": 14.3,
         "actions_90d": {
           "up": 0,
           "down": 2,
-          "other": 9,
-          "total": 11
+          "other": 12,
+          "total": 14
         },
         "recent_downgrades": [
           {
@@ -777,14 +738,21 @@
           "strong_sell": 0,
           "total": 15
         },
-        "downgrade_90d_pct": 0.0,
+        "downgrade_90d_pct": 11.1,
         "actions_90d": {
           "up": 0,
-          "down": 0,
-          "other": 6,
-          "total": 6
+          "down": 1,
+          "other": 8,
+          "total": 9
         },
-        "recent_downgrades": [],
+        "recent_downgrades": [
+          {
+            "date": "2026-12-14",
+            "firm": "Barclays",
+            "from": "Overweight",
+            "to": "Equal-Weight"
+          }
+        ],
         "next_earnings_date": "2027-03-01",
         "days_to_earnings": 68,
         "earnings_is_estimate": true,
@@ -848,8 +816,8 @@
         "actions_90d": {
           "up": 1,
           "down": 0,
-          "other": 34,
-          "total": 35
+          "other": 36,
+          "total": 37
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-02-10",
@@ -1225,14 +1193,20 @@
           "strong_sell": 0,
           "total": 52
         },
-        "downgrade_90d_pct": 6.9,
+        "downgrade_90d_pct": 9.4,
         "actions_90d": {
           "up": 1,
-          "down": 2,
-          "other": 26,
-          "total": 29
+          "down": 3,
+          "other": 28,
+          "total": 32
         },
         "recent_downgrades": [
+          {
+            "date": "2026-12-11",
+            "firm": "Piper Sandler",
+            "from": "Overweight",
+            "to": "Neutral"
+          },
           {
             "date": "2026-10-22",
             "firm": "Wolfe Research",
@@ -1308,8 +1282,8 @@
         "actions_90d": {
           "up": 0,
           "down": 0,
-          "other": 11,
-          "total": 11
+          "other": 13,
+          "total": 13
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-02-18",
@@ -1370,12 +1344,12 @@
           "strong_sell": 0,
           "total": 29
         },
-        "downgrade_90d_pct": 9.1,
+        "downgrade_90d_pct": 6.7,
         "actions_90d": {
           "up": 1,
           "down": 1,
-          "other": 9,
-          "total": 11
+          "other": 13,
+          "total": 15
         },
         "recent_downgrades": [
           {
@@ -1406,10 +1380,10 @@
         "early_stops": 6
       },
       "short_win": {
-        "win_pct": 76.5,
-        "total": 34,
+        "win_pct": 74.3,
+        "total": 35,
         "wins": 26,
-        "early_stops": 8
+        "early_stops": 9
       },
       "long_recent": {
         "offset": 0,
@@ -1447,8 +1421,8 @@
         "actions_90d": {
           "up": 0,
           "down": 0,
-          "other": 14,
-          "total": 14
+          "other": 16,
+          "total": 16
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-02-25",
@@ -1539,12 +1513,12 @@
           "strong_sell": 3,
           "total": 19
         },
-        "downgrade_90d_pct": 10.0,
+        "downgrade_90d_pct": 7.7,
         "actions_90d": {
           "up": 0,
           "down": 1,
-          "other": 9,
-          "total": 10
+          "other": 12,
+          "total": 13
         },
         "recent_downgrades": [
           {
@@ -1612,14 +1586,21 @@
           "strong_sell": 1,
           "total": 17
         },
-        "downgrade_90d_pct": 0.0,
+        "downgrade_90d_pct": 6.7,
         "actions_90d": {
           "up": 0,
-          "down": 0,
-          "other": 13,
-          "total": 13
+          "down": 1,
+          "other": 14,
+          "total": 15
         },
-        "recent_downgrades": [],
+        "recent_downgrades": [
+          {
+            "date": "2026-12-18",
+            "firm": "BMO Capital",
+            "from": "Outperform",
+            "to": "Market Perform"
+          }
+        ],
         "next_earnings_date": "2027-01-15",
         "days_to_earnings": 23,
         "earnings_is_estimate": false,
@@ -1635,9 +1616,9 @@
       "chg_pct": 0.32,
       "bull_stack": false,
       "long_win": {
-        "win_pct": 79.2,
-        "total": 24,
-        "wins": 19,
+        "win_pct": 80.0,
+        "total": 25,
+        "wins": 20,
         "early_stops": 5
       },
       "short_win": {
@@ -1748,8 +1729,8 @@
         "actions_90d": {
           "up": 0,
           "down": 0,
-          "other": 8,
-          "total": 8
+          "other": 10,
+          "total": 10
         },
         "recent_downgrades": [],
         "next_earnings_date": "2027-02-09",
@@ -1879,9 +1860,9 @@
         "next_earnings_date": "2027-03-25",
         "days_to_earnings": 92,
         "earnings_is_estimate": true,
-        "target_mean": 46.0599,
-        "target_high": 61.9711,
-        "target_low": 22.9914,
+        "target_mean": 46.0638,
+        "target_high": 61.9764,
+        "target_low": 22.9934,
         "upside_pct": 30.5
       },
       "weekly": null,
