@@ -296,7 +296,7 @@
       font-size: 15px;
       font-weight: 700;
       color: var(--text);
-      margin-bottom: 4px;
+      margin-bottom: 14px;
     }
     .modal-desc {
       font-size: 12px;
@@ -971,7 +971,6 @@
   <div id="cloud-modal" class="modal-mask" onclick="if(event.target===this) closeCloudModal()">
     <div class="modal-box">
       <div class="modal-title">云端扫描刷新配置</div>
-      <div class="modal-desc">仅保存在当前浏览器本地（localStorage），不写入网页源码。配置后点击「云端刷新」即可触发私有仓库 GitHub Actions 重扫。</div>
       <div class="modal-field">
         <label for="cfg-repo">私有策略仓库（owner/repo）</label>
         <input id="cfg-repo" type="text" name="gh_engine_repo_cfg" placeholder="例如 owner/repo" autocomplete="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" />
