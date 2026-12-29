@@ -1,12 +1,24 @@
 {
-  "updated_at": "2026-12-29 10:50:16",
+  "updated_at": "2026-12-29 16:36:55",
   "long": {
     "0": [
+      {
+        "ticker": "2259.HK",
+        "market": "HK",
+        "category": "stock",
+        "win_pct": 100.0
+      },
       {
         "ticker": "BURL",
         "market": "US",
         "category": "stock",
         "win_pct": 86.7
+      },
+      {
+        "ticker": "512070.SS",
+        "market": "CN",
+        "category": "index_etf",
+        "win_pct": 84.0
       },
       {
         "ticker": "MOO",
@@ -27,24 +39,6 @@
         "win_pct": 78.9
       },
       {
-        "ticker": "002008.SZ",
-        "market": "CN",
-        "category": "stock",
-        "win_pct": 77.8
-      },
-      {
-        "ticker": "1024.HK",
-        "market": "HK",
-        "category": "stock",
-        "win_pct": 77.3
-      },
-      {
-        "ticker": "2513.HK",
-        "market": "HK",
-        "category": "stock",
-        "win_pct": 75.0
-      },
-      {
         "ticker": "GFS",
         "market": "US",
         "category": "stock",
@@ -57,22 +51,28 @@
         "win_pct": 73.9
       },
       {
-        "ticker": "301200.SZ",
+        "ticker": "300236.SZ",
         "market": "CN",
         "category": "stock",
-        "win_pct": 70.8
-      },
-      {
-        "ticker": "300853.SZ",
-        "market": "CN",
-        "category": "stock",
-        "win_pct": 68.2
+        "win_pct": 68.4
       },
       {
         "ticker": "XME",
         "market": "US",
         "category": "index_etf",
         "win_pct": 67.9
+      },
+      {
+        "ticker": "688498.SS",
+        "market": "CN",
+        "category": "stock",
+        "win_pct": 63.2
+      },
+      {
+        "ticker": "688167.SS",
+        "market": "CN",
+        "category": "stock",
+        "win_pct": 61.9
       },
       {
         "ticker": "SIMO",
@@ -104,13 +104,13 @@
         "ticker": "KO",
         "market": "US",
         "category": "stock",
-        "win_pct": 85.2
+        "win_pct": 84.6
       },
       {
         "ticker": "600760.SS",
         "market": "CN",
         "category": "stock",
-        "win_pct": 84.6
+        "win_pct": 81.5
       },
       {
         "ticker": "AMPX",
@@ -165,22 +165,10 @@
   "short": {
     "0": [
       {
-        "ticker": "515220.SS",
-        "market": "CN",
-        "category": "index_etf",
-        "win_pct": 83.8
-      },
-      {
         "ticker": "XLRE",
         "market": "US",
         "category": "index_etf",
         "win_pct": 74.1
-      },
-      {
-        "ticker": "002645.SZ",
-        "market": "CN",
-        "category": "stock",
-        "win_pct": 73.0
       },
       {
         "ticker": "BWET",
@@ -193,12 +181,6 @@
         "market": "US",
         "category": "stock",
         "win_pct": 60.7
-      },
-      {
-        "ticker": "3069.HK",
-        "market": "HK",
-        "category": "index_etf",
-        "win_pct": 58.5
       },
       {
         "ticker": "3067.HK",
@@ -239,6 +221,12 @@
         "win_pct": 72.7
       },
       {
+        "ticker": "1288.HK",
+        "market": "HK",
+        "category": "stock",
+        "win_pct": 72.2
+      },
+      {
         "ticker": "2259.HK",
         "market": "HK",
         "category": "stock",
@@ -251,16 +239,10 @@
         "win_pct": 71.4
       },
       {
-        "ticker": "1288.HK",
-        "market": "HK",
-        "category": "stock",
-        "win_pct": 70.3
-      },
-      {
         "ticker": "MRVL",
         "market": "US",
         "category": "stock",
-        "win_pct": 70.3
+        "win_pct": 71.1
       },
       {
         "ticker": "USO",
@@ -272,7 +254,7 @@
         "ticker": "3330.HK",
         "market": "HK",
         "category": "stock",
-        "win_pct": 62.9
+        "win_pct": 63.9
       },
       {
         "ticker": "VLO",
