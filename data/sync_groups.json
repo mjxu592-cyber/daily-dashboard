@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 16:37:36",
+  "updated_at": "2026-12-31 09:07:04",
   "long": {
     "0": [
       {
@@ -7,12 +7,6 @@
         "market": "HK",
         "category": "stock",
         "win_pct": 81.2
-      },
-      {
-        "ticker": "RXRX",
-        "market": "US",
-        "category": "stock",
-        "win_pct": 79.3
       },
       {
         "ticker": "NIKKEI",
@@ -27,34 +21,10 @@
         "win_pct": 78.8
       },
       {
-        "ticker": "DNA",
-        "market": "US",
-        "category": "stock",
-        "win_pct": 77.8
-      },
-      {
-        "ticker": "CELH",
-        "market": "US",
-        "category": "stock",
-        "win_pct": 75.0
-      },
-      {
         "ticker": "2388.HK",
         "market": "HK",
         "category": "stock",
-        "win_pct": 73.7
-      },
-      {
-        "ticker": "JNJ",
-        "market": "US",
-        "category": "stock",
-        "win_pct": 71.4
-      },
-      {
-        "ticker": "HXL",
-        "market": "US",
-        "category": "stock",
-        "win_pct": 60.6
+        "win_pct": 75.0
       },
       {
         "ticker": "3750.HK",
@@ -77,46 +47,34 @@
         "win_pct": 100.0
       },
       {
-        "ticker": "BURL",
+        "ticker": "RXRX",
         "market": "US",
         "category": "stock",
-        "win_pct": 86.7
+        "win_pct": 79.3
       },
       {
-        "ticker": "MOO",
-        "market": "US",
-        "category": "index_etf",
-        "win_pct": 79.2
-      },
-      {
-        "ticker": "NVO",
+        "ticker": "DNA",
         "market": "US",
         "category": "stock",
-        "win_pct": 78.9
+        "win_pct": 77.8
       },
       {
-        "ticker": "GFS",
+        "ticker": "CELH",
         "market": "US",
         "category": "stock",
         "win_pct": 75.0
       },
       {
-        "ticker": "INTA",
+        "ticker": "JNJ",
         "market": "US",
         "category": "stock",
-        "win_pct": 73.9
+        "win_pct": 71.4
       },
       {
         "ticker": "300236.SZ",
         "market": "CN",
         "category": "stock",
         "win_pct": 68.4
-      },
-      {
-        "ticker": "XME",
-        "market": "US",
-        "category": "index_etf",
-        "win_pct": 67.9
       },
       {
         "ticker": "688498.SS",
@@ -131,27 +89,311 @@
         "win_pct": 61.9
       },
       {
-        "ticker": "SIMO",
+        "ticker": "HXL",
         "market": "US",
         "category": "stock",
-        "win_pct": 60.0
-      },
-      {
-        "ticker": "ASML",
-        "market": "US",
-        "category": "stock",
-        "win_pct": 56.2
-      },
-      {
-        "ticker": "VELO",
-        "market": "US",
-        "category": "stock",
-        "win_pct": 40.0
+        "win_pct": 60.6
       }
     ]
   },
   "short": {
     "0": [
+      {
+        "ticker": "ASST",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 86.7
+      },
+      {
+        "ticker": "SKYY",
+        "market": "US",
+        "category": "index_etf",
+        "win_pct": 80.0
+      },
+      {
+        "ticker": "RVTY",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 77.1
+      },
+      {
+        "ticker": "SMH",
+        "market": "US",
+        "category": "index_etf",
+        "win_pct": 77.1
+      },
+      {
+        "ticker": "603738.SS",
+        "market": "CN",
+        "category": "stock",
+        "win_pct": 75.6
+      },
+      {
+        "ticker": "OKTA",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 75.0
+      },
+      {
+        "ticker": "ADI",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 74.2
+      },
+      {
+        "ticker": "DIOD",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 73.5
+      },
+      {
+        "ticker": "KIE",
+        "market": "US",
+        "category": "index_etf",
+        "win_pct": 73.3
+      },
+      {
+        "ticker": "002645.SZ",
+        "market": "CN",
+        "category": "stock",
+        "win_pct": 73.0
+      },
+      {
+        "ticker": "PSX",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 72.2
+      },
+      {
+        "ticker": "SPHB",
+        "market": "US",
+        "category": "index_etf",
+        "win_pct": 72.2
+      },
+      {
+        "ticker": "VST",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 71.4
+      },
+      {
+        "ticker": "TXN",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 71.1
+      },
+      {
+        "ticker": "NVDA",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 71.0
+      },
+      {
+        "ticker": "BSX",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 70.0
+      },
+      {
+        "ticker": "STLD",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 69.8
+      },
+      {
+        "ticker": "TWST",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 69.7
+      },
+      {
+        "ticker": "BWLP",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 69.2
+      },
+      {
+        "ticker": "LRCX",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 69.2
+      },
+      {
+        "ticker": "COIN",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 68.6
+      },
+      {
+        "ticker": "NUE",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 68.4
+      },
+      {
+        "ticker": "RIG",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 67.6
+      },
+      {
+        "ticker": "CFG",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 67.5
+      },
+      {
+        "ticker": "CRWD",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 67.4
+      },
+      {
+        "ticker": "HUT",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 66.7
+      },
+      {
+        "ticker": "USAR",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 66.7
+      },
+      {
+        "ticker": "NU",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 65.9
+      },
+      {
+        "ticker": "ZS",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 65.9
+      },
+      {
+        "ticker": "KRE",
+        "market": "US",
+        "category": "index_etf",
+        "win_pct": 65.0
+      },
+      {
+        "ticker": "CLS",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 64.7
+      },
+      {
+        "ticker": "SMFG",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 64.7
+      },
+      {
+        "ticker": "688257.SS",
+        "market": "CN",
+        "category": "stock",
+        "win_pct": 64.0
+      },
+      {
+        "ticker": "LAND",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 64.0
+      },
+      {
+        "ticker": "BHP",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 62.5
+      },
+      {
+        "ticker": "TLN",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 62.2
+      },
+      {
+        "ticker": "CROX",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 61.8
+      },
+      {
+        "ticker": "HXL",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 61.5
+      },
+      {
+        "ticker": "URA",
+        "market": "US",
+        "category": "index_etf",
+        "win_pct": 61.1
+      },
+      {
+        "ticker": "NEM",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 60.0
+      },
+      {
+        "ticker": "SNOW",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 60.0
+      },
+      {
+        "ticker": "KB",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 59.5
+      },
+      {
+        "ticker": "VSH",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 58.6
+      },
+      {
+        "ticker": "ENPH",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 57.6
+      },
+      {
+        "ticker": "HIVE",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 57.1
+      },
+      {
+        "ticker": "XLC",
+        "market": "US",
+        "category": "index_etf",
+        "win_pct": 52.8
+      },
+      {
+        "ticker": "MFG",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 52.6
+      },
+      {
+        "ticker": "ZETA",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 51.2
+      },
+      {
+        "ticker": "XME",
+        "market": "US",
+        "category": "index_etf",
+        "win_pct": 46.7
+      }
+    ],
+    "1": [
       {
         "ticker": "ASST",
         "market": "US",
@@ -175,18 +417,6 @@
         "market": "US",
         "category": "stock",
         "win_pct": 75.7
-      },
-      {
-        "ticker": "603738.SS",
-        "market": "CN",
-        "category": "stock",
-        "win_pct": 73.8
-      },
-      {
-        "ticker": "002645.SZ",
-        "market": "CN",
-        "category": "stock",
-        "win_pct": 73.0
       },
       {
         "ticker": "KEYS",
@@ -223,12 +453,6 @@
         "market": "US",
         "category": "stock",
         "win_pct": 65.0
-      },
-      {
-        "ticker": "688257.SS",
-        "market": "CN",
-        "category": "stock",
-        "win_pct": 64.0
       },
       {
         "ticker": "IRM",
@@ -313,44 +537,6 @@
         "market": "US",
         "category": "stock",
         "win_pct": 41.7
-      }
-    ],
-    "1": [
-      {
-        "ticker": "XLRE",
-        "market": "US",
-        "category": "index_etf",
-        "win_pct": 74.1
-      },
-      {
-        "ticker": "BWET",
-        "market": "US",
-        "category": "index_etf",
-        "win_pct": 72.2
-      },
-      {
-        "ticker": "HOOD",
-        "market": "US",
-        "category": "stock",
-        "win_pct": 60.7
-      },
-      {
-        "ticker": "3069.HK",
-        "market": "HK",
-        "category": "index_etf",
-        "win_pct": 58.5
-      },
-      {
-        "ticker": "3067.HK",
-        "market": "HK",
-        "category": "index_etf",
-        "win_pct": 58.1
-      },
-      {
-        "ticker": "CEG",
-        "market": "US",
-        "category": "stock",
-        "win_pct": 55.3
       }
     ]
   }
