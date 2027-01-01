@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 11:36:27",
+  "updated_at": "2027-01-01 16:36:45",
   "long": {
     "0": [
       {
@@ -87,12 +87,6 @@
         "win_pct": 70.4
       },
       {
-        "ticker": "300853.SZ",
-        "market": "CN",
-        "category": "stock",
-        "win_pct": 69.6
-      },
-      {
         "ticker": "515120.SS",
         "market": "CN",
         "category": "index_etf",
@@ -103,6 +97,12 @@
         "market": "CN",
         "category": "index_etf",
         "win_pct": 69.0
+      },
+      {
+        "ticker": "300853.SZ",
+        "market": "CN",
+        "category": "stock",
+        "win_pct": 68.2
       },
       {
         "ticker": "512580.SS",
@@ -176,7 +176,7 @@
         "ticker": "2388.HK",
         "market": "HK",
         "category": "stock",
-        "win_pct": 76.2
+        "win_pct": 75.0
       },
       {
         "ticker": "3750.HK",
@@ -267,6 +267,12 @@
         "win_pct": 68.4
       },
       {
+        "ticker": "SBGSY",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 68.3
+      },
+      {
         "ticker": "LNG",
         "market": "US",
         "category": "stock",
@@ -339,6 +345,12 @@
         "win_pct": 60.7
       },
       {
+        "ticker": "ABBNY",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 59.4
+      },
+      {
         "ticker": "FEZ",
         "market": "US",
         "category": "index_etf",
@@ -355,18 +367,6 @@
         "market": "US",
         "category": "stock",
         "win_pct": 55.6
-      },
-      {
-        "ticker": "SMERY",
-        "market": "US",
-        "category": "stock",
-        "win_pct": 55.2
-      },
-      {
-        "ticker": "RYCEY",
-        "market": "US",
-        "category": "stock",
-        "win_pct": 46.2
       },
       {
         "ticker": "ATI",
@@ -398,7 +398,7 @@
         "ticker": "RVTY",
         "market": "US",
         "category": "stock",
-        "win_pct": 77.1
+        "win_pct": 77.8
       },
       {
         "ticker": "SMH",
@@ -527,12 +527,6 @@
         "win_pct": 67.6
       },
       {
-        "ticker": "CFG",
-        "market": "US",
-        "category": "stock",
-        "win_pct": 67.5
-      },
-      {
         "ticker": "CRWD",
         "market": "US",
         "category": "stock",
@@ -561,6 +555,12 @@
         "market": "US",
         "category": "stock",
         "win_pct": 65.9
+      },
+      {
+        "ticker": "CFG",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 65.0
       },
       {
         "ticker": "KRE",
