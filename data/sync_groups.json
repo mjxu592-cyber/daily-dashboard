@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 09:08:15",
+  "updated_at": "2027-01-01 11:36:27",
   "long": {
     "0": [
       {
@@ -176,7 +176,7 @@
         "ticker": "2388.HK",
         "market": "HK",
         "category": "stock",
-        "win_pct": 75.0
+        "win_pct": 76.2
       },
       {
         "ticker": "3750.HK",
@@ -247,6 +247,12 @@
         "market": "US",
         "category": "stock",
         "win_pct": 71.1
+      },
+      {
+        "ticker": "ITA",
+        "market": "US",
+        "category": "index_etf",
+        "win_pct": 69.4
       },
       {
         "ticker": "FCX",
@@ -337,6 +343,12 @@
         "market": "US",
         "category": "index_etf",
         "win_pct": 57.9
+      },
+      {
+        "ticker": "AMAT",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 56.1
       },
       {
         "ticker": "UMC",
@@ -551,6 +563,12 @@
         "win_pct": 65.9
       },
       {
+        "ticker": "KRE",
+        "market": "US",
+        "category": "index_etf",
+        "win_pct": 65.0
+      },
+      {
         "ticker": "CLS",
         "market": "US",
         "category": "stock",
@@ -561,12 +579,6 @@
         "market": "US",
         "category": "stock",
         "win_pct": 64.7
-      },
-      {
-        "ticker": "KRE",
-        "market": "US",
-        "category": "index_etf",
-        "win_pct": 64.1
       },
       {
         "ticker": "688257.SS",
