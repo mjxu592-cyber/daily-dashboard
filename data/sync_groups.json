@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 16:36:45",
+  "updated_at": "2027-01-02 09:07:17",
   "long": {
     "0": [
       {
@@ -87,6 +87,12 @@
         "win_pct": 70.4
       },
       {
+        "ticker": "300853.SZ",
+        "market": "CN",
+        "category": "stock",
+        "win_pct": 69.6
+      },
+      {
         "ticker": "515120.SS",
         "market": "CN",
         "category": "index_etf",
@@ -97,12 +103,6 @@
         "market": "CN",
         "category": "index_etf",
         "win_pct": 69.0
-      },
-      {
-        "ticker": "300853.SZ",
-        "market": "CN",
-        "category": "stock",
-        "win_pct": 68.2
       },
       {
         "ticker": "512580.SS",
@@ -177,6 +177,18 @@
         "market": "HK",
         "category": "stock",
         "win_pct": 75.0
+      },
+      {
+        "ticker": "ALXO",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 66.7
+      },
+      {
+        "ticker": "BIOA",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 66.7
       },
       {
         "ticker": "3750.HK",
@@ -395,10 +407,16 @@
         "win_pct": 80.0
       },
       {
+        "ticker": "INO",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 78.8
+      },
+      {
         "ticker": "RVTY",
         "market": "US",
         "category": "stock",
-        "win_pct": 77.8
+        "win_pct": 77.1
       },
       {
         "ticker": "SMH",
@@ -527,6 +545,12 @@
         "win_pct": 67.6
       },
       {
+        "ticker": "CFG",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 67.5
+      },
+      {
         "ticker": "CRWD",
         "market": "US",
         "category": "stock",
@@ -557,18 +581,6 @@
         "win_pct": 65.9
       },
       {
-        "ticker": "CFG",
-        "market": "US",
-        "category": "stock",
-        "win_pct": 65.0
-      },
-      {
-        "ticker": "KRE",
-        "market": "US",
-        "category": "index_etf",
-        "win_pct": 65.0
-      },
-      {
         "ticker": "CLS",
         "market": "US",
         "category": "stock",
@@ -579,6 +591,12 @@
         "market": "US",
         "category": "stock",
         "win_pct": 64.7
+      },
+      {
+        "ticker": "KRE",
+        "market": "US",
+        "category": "index_etf",
+        "win_pct": 64.1
       },
       {
         "ticker": "688257.SS",
@@ -654,6 +672,12 @@
       },
       {
         "ticker": "HIVE",
+        "market": "US",
+        "category": "stock",
+        "win_pct": 57.1
+      },
+      {
+        "ticker": "KLRA",
         "market": "US",
         "category": "stock",
         "win_pct": 57.1
